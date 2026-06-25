@@ -1,0 +1,2 @@
+
+Item ID: 001, Item Name: Belt, Category: Collars, Price: Rs. 1000
